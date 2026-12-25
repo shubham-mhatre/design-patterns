@@ -4,6 +4,8 @@
 
 The **Composite** pattern is a structural design pattern that lets you compose objects into **tree structures** and then treat **individual objects and groups of objects uniformly**.
 
+-  basically, it lets you treat individual objects and groups of objects uniformly.
+
 The client calls the same method on a single object or on a whole tree, without checking which one it is.
 
 ## Real-Life Example
